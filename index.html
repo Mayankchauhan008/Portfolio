@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mayank Chauhan — AI/ML Engineer</title>
+  <meta name="description"
+    content="Mayank Chauhan — AI/ML undergraduate specializing in computer vision, predictive modeling and applied machine learning systems.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+
+  <!-- HEADER / NAVIGATION -->
+  <header>
+    <div class="wrap">
+      <nav>
+        <a href="#home" class="logo">MC<span>.</span></a>
+        <div class="nav-links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#techstack">Skills</a>
+          <a href="#portfolio">Projects</a>
+          <a href="#certifications">Certifications</a>
+          <a href="#contact" class="nav-cta">Contact</a>
+        </div>
+        <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#techstack">Skills</a>
+      <a href="#portfolio">Projects</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-glow"></div>
+      <div class="wrap">
+        <div class="eyebrow"><span class="dot"></span> Open to Data Scientist / ML Engineer roles</div>
+        <h1>Hey, I'm Mayank —<br>I build systems that <em>see, classify, and decide.</em></h1>
+        <p class="hero-sub">AI &amp; ML undergraduate at CHARUSAT. Computer vision, applied statistics, and models that
+          actually sit behind an API.</p>
+
+        <div class="hero-actions">
+          <a href="#portfolio" class="btn btn-primary">View Projects &rarr;</a>
+          <a href="Mayank_Chauhan_Resume.pdf" class="btn btn-ghost" download>View resume</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="section-num">01</span>
+          <h2>About &amp; Education</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="details-grid">
+          <!-- Profile Card -->
+          <div class="details-card glow-card reveal">
+            <img src="MayankPhoto.png" alt="Mayank Chauhan" loading="lazy"
+              onerror="this.src='https://avatars.githubusercontent.com/u/149558223?v=4'">
+            <div class="d-name">Mayank Chauhan</div>
+            <div class="d-loc">Lives in Bhanvad, Dwarka, Gujarat, India</div>
+            <div class="details-links">
+              <a href="https://www.linkedin.com/in/mayank-chauhan2005/" target="_blank" rel="noopener">LinkedIn
+                &nearr;</a>
+              <a href="https://github.com/Mayankchauhan008" target="_blank" rel="noopener">GitHub &nearr;</a>
+              <div class="email-box bracket-frame">
+                <a href="mailto:mayankchauhan966@gmail.com" class="email-box-link">
+                  <span class="email-box-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="2" y="4" width="20" height="16" rx="2"/>
+                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                    </svg>
+                  </span>
+                  <span class="email-box-address">mayankchauhan966@gmail.com</span>
+                  <span class="email-box-copy" title="Copy to clipboard">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                    </svg>
+                  </span>
+                </a>
+              </div>
+            </div>
+            <a href="Mayank_Chauhan_Resume.pdf" download class="btn btn-primary"
+              style="width:100%; justify-content:center;">View resume</a>
+          </div>
+
+          <!-- Education & Biography -->
+          <div class="edu-list reveal">
+            <div class="edu-item glow-card bracket-frame">
+              <h3>B.Tech, Artificial Intelligence &amp; Machine Learning</h3>
+              <div class="org">Charotar University of Science and Technology (CHARUSAT)</div>
+              <div class="meta">2023 – 2027 · CGPA 8.33 / 10 (up to semester 6)</div>
+            </div>
+            <div class="additional-info">
+              <p>I'm a B.Tech AI &amp; ML student who cares less about hitting 90% accuracy in a notebook and more about
+                what happens once that model sits behind an API and takes real traffic. That's the throughline across my
+                work: a cashier-less retail system that earned a published patent, standalone detectors for phishing
+                URLs, XSS payloads and pneumonia from chest X-rays, and a data analytics internship where I shipped 7+
+                end-to-end models across finance, healthcare, marketing and manufacturing.</p>
+              <p>I'm currently looking for full-time Data Scientist or Machine Learning Engineer roles — the kind where
+                a model you built has to survive contact with real users.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE SECTION -->
+    <section id="experience">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="section-num">02</span>
+          <h2>Experience</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="timeline-wrapper">
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="experience-card glow-card bracket-frame">
+              <h3>Data Analyst Intern</h3>
+              <div class="role-meta">
+                <div class="org">Samatrix Consulting Pvt. Ltd. · Remote</div>
+                <div class="meta">May – Jun 2025</div>
+              </div>
+              <ul class="experience-desc">
+                <li>Executed 7+ end-to-end analytics and ML projects across finance, healthcare, marketing and
+                  manufacturing, using Logistic Regression, Random Forest and XGBoost to hit 90%+ accuracy.</li>
+                <li>Ran feature engineering, cross-validation and hyperparameter tuning; applied survival analysis, A/B
+                  testing and statistical simulation.</li>
+                <li>Automated preprocessing pipelines (&minus;30% manual effort); built dashboards (+25% reporting
+                  insight); wired models into REST APIs.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS & TECHNOLOGIES SECTION -->
+    <section id="techstack">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="section-num">03</span>
+          <h2>Technologies</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="tech-category reveal">
+          <div class="tech-category-title">Languages</div>
+          <div class="tech-grid">
+            <div class="tech-chip"><img src="https://img.icons8.com/color/48/python--v1.png" alt="Python logo">Python
+            </div>
+            <div class="tech-chip"><img src="https://img.icons8.com/color/48/c-plus-plus-logo.png" alt="C++ logo">C /
+              C++</div>
+            <div class="tech-chip"><img src="https://img.icons8.com/color/48/r-project.png" alt="R logo">R</div>
+            <div class="tech-chip"><img src="https://img.icons8.com/color/48/sql.png" alt="SQL logo">SQL</div>
+          </div>
+        </div>
+
+        <div class="tech-category reveal">
+          <div class="tech-category-title">Machine Learning &amp; Deep Learning</div>
+          <div class="tech-grid">
+            <div class="tech-chip"><img
+                src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg"
+                alt="Scikit-learn logo">Scikit-learn</div>
+            <div class="tech-chip"><img src="https://img.icons8.com/color/48/tensorflow.png"
+                alt="Tensorflow logo">TensorFlow / Keras</div>
+            <div class="tech-chip"><img src="https://img.icons8.com/fluency/48/opencv.png" alt="OpenCV logo">OpenCV
+            </div>
+            <div class="tech-chip"><img src="https://img.icons8.com/color/48/numpy.png" alt="NumPy logo">NumPy</div>
+            <div class="tech-chip"><img src="https://img.icons8.com/color/48/pandas.png" alt="Pandas logo">Pandas</div>
+            <div class="tech-chip"><img src="https://img.icons8.com/color/48/matplotlib.png"
+                alt="Matplotlib logo">Matplotlib / Seaborn</div>
+          </div>
+        </div>
+
+        <div class="tech-category reveal">
+          <div class="tech-category-title">Backend, Data &amp; Tools</div>
+          <div class="tech-grid">
+            <div class="tech-chip"><img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg"
+                alt="Flask logo" style="filter: invert(1);">Flask</div>
+            <div class="tech-chip"><img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg"
+                alt="MySQL logo">MySQL</div>
+            <div class="tech-chip"><img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg"
+                alt="SQLite logo">SQLite</div>
+            <div class="tech-chip"><img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git logo">Git
+            </div>
+            <div class="tech-chip"><img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg"
+                alt="Jupyter logo">Jupyter</div>
+            <div class="tech-chip"><img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecolab/googlecolab-original.svg"
+                alt="Google Colab logo">Google Colab</div>
+            <div class="tech-chip"><img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kaggle/kaggle-original.svg"
+                alt="Kaggle logo">Kaggle</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO SECTION -->
+    <section id="portfolio">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="section-num">04</span>
+          <h2>Projects Dashboard</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <!-- Dashboard Filters -->
+        <div class="dashboard-filters reveal">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="cat-ai">AI &amp; Computer Vision</button>
+          <button class="filter-btn" data-filter="cat-cyber">Cybersecurity &amp; ML</button>
+          <button class="filter-btn" data-filter="cat-data">Data &amp; Analytics</button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="project-grid-main" id="projectsContainer">
+
+          <!-- AI & CV: Smart Trolley -->
+          <article class="project-card glow-card bracket-frame reveal cat-ai">
+            <div class="project-top">
+              <h3 class="project-title">Smart Trolley</h3>
+              <span class="badge cv">Computer Vision</span>
+            </div>
+            <div class="project-stack mono">Python · CNN · OpenCV · Flask · MySQL · Patent</div>
+            <ul class="project-desc">
+              <li>AI-based automated billing system using a custom CNN for real-time product detection.</li>
+              <li>Virtual cart management, updated live as items are recognized in-frame.</li>
+              <li>92% detection accuracy on a custom-labeled product dataset.</li>
+              <li>Flask backend with MySQL handling secure transactions end to end.</li>
+            </ul>
+
+          </article>
+
+          <!-- AI & CV: Testing-Pneumonia -->
+          <article class="project-card glow-card bracket-frame reveal cat-ai">
+            <div class="project-top">
+              <h3 class="project-title">Pneumonia Classifier</h3>
+              <span class="badge cv">Deep Learning</span>
+            </div>
+            <div class="project-stack mono">Keras · TensorFlow · OpenCV · Python</div>
+            <ul class="project-desc">
+              <li>4-block CNN classifying chest X-rays as Normal or Pneumonia, trained on Kaggle chest-xray-pneumonia
+                dataset.</li>
+              <li>Achieved 94.6% test accuracy and 0.22 test loss.</li>
+              <li>Integrated early stopping and validation checks to prevent model overfitting.</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/Mayankchauhan008/Testing-Pneumonia" target="_blank" rel="noopener"
+                class="project-link">Repository &rarr;</a>
+            </div>
+          </article>
+
+          <!-- AI & CV: Real-Time-AI-Travel-Planner -->
+          <article class="project-card glow-card bracket-frame reveal cat-ai">
+            <div class="project-top">
+              <h3 class="project-title">AI Travel Planner</h3>
+              <span class="badge ml">AI Agent</span>
+            </div>
+            <div class="project-stack mono">Python · Streamlit · OpenAI · Maps API · Weather API</div>
+            <ul class="project-desc">
+              <li>Intelligent travel planning agent generating personalized day-wise itineraries using LLMs.</li>
+              <li>Features hotel recommendations, packing lists, weather forecasts, and interactive Maps.</li>
+              <li>Supports layout customization and exports final itineraries to PDF formats.</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/Mayankchauhan008/Real-Time-AI-Travel-Planner" target="_blank" rel="noopener"
+                class="project-link">Repository &rarr;</a>
+            </div>
+          </article>
+
+          <!-- AI & CV: DL Architectures -->
+          <article class="project-card glow-card bracket-frame reveal cat-ai">
+            <div class="project-top">
+              <h3 class="project-title">Deep Learning Suite</h3>
+              <span class="badge cv">CNN Implementations</span>
+            </div>
+            <div class="project-stack mono">TensorFlow · Keras · ResNet · GoogLeNet · AlexNet</div>
+            <ul class="project-desc">
+              <li>Curated collection of classic CNN architectures built from scratch or using Transfer Learning.</li>
+              <li>Includes implementations of ResNet, Inception-ResNet, GoogLeNet, AlexNet, and LeNet-5.</li>
+              <li>Showcases image classification, fine-tuning, residuals, and deep neural workflow blocks.</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/Mayankchauhan008/DL" target="_blank" rel="noopener"
+                class="project-link">Repository &rarr;</a>
+            </div>
+          </article>
+
+          <!-- AI & CV: CodeAlpha Handwritten Recognition -->
+          <article class="project-card glow-card bracket-frame reveal cat-ai">
+            <div class="project-top">
+              <h3 class="project-title">Handwritten Recognition</h3>
+              <span class="badge cv">Computer Vision</span>
+            </div>
+            <div class="project-stack mono">Python · Jupyter · CNN · TensorFlow · Keras</div>
+            <ul class="project-desc">
+              <li>Handwritten character and digit classification model built as a deep learning script.</li>
+              <li>Processes image inputs, labels coordinates, and evaluates classifications.</li>
+              <li>Trained using CNN pipelines to maximize character pattern recognition rates.</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/Mayankchauhan008/CodeAlpha_Handwritten_Recognition" target="_blank"
+                rel="noopener" class="project-link">Repository &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Cybersecurity & ML: CyberGuard-AI -->
+          <article class="project-card glow-card bracket-frame reveal cat-cyber">
+            <div class="project-top">
+              <h3 class="project-title">CyberGuard AI</h3>
+              <span class="badge sec">Cybersecurity</span>
+            </div>
+            <div class="project-stack mono">Python · Flask · Scikit-learn · XGBoost · SQLite</div>
+            <ul class="project-desc">
+              <li>Web application identifying Phishing URLs and Cross-Site Scripting (XSS) injection threats.</li>
+              <li>Benchmarked Random Forest &amp; XGBoost classifiers (94% accuracy, 0.93 F1-score).</li>
+              <li>Features an active User Authentication dashboard with SQLite and SHA-256 password hashing.</li>
+              <li>Supports real-time predictions and evaluations served via a Flask UI.</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/Mayankchauhan008/CyberGuard-AI" target="_blank" rel="noopener"
+                class="project-link">Repository &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Cybersecurity & ML: FRAUDSHIELD-AI -->
+          <article class="project-card glow-card bracket-frame reveal cat-cyber">
+            <div class="project-top">
+              <h3 class="project-title">FraudShield AI</h3>
+              <span class="badge ml">Fraud Detection</span>
+            </div>
+            <div class="project-stack mono">Jupyter · Python · XGBoost · ANN · SHAP · Streamlit</div>
+            <ul class="project-desc">
+              <li>Comprehensive solution for credit card fraud detection using advanced machine learning models.</li>
+              <li>Trains and compares Logistic Regression, Decision Trees, Random Forests, XGBoost, and ANNs.</li>
+              <li>Utilizes SHAP values to explain and justify model prediction features and outputs.</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/Mayankchauhan008/FRAUDSHIELD-AI" target="_blank" rel="noopener"
+                class="project-link">Repository &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Cybersecurity & ML: PHISHING-WEB-SITES-DETECTION -->
+          <article class="project-card glow-card bracket-frame reveal cat-cyber">
+            <div class="project-top">
+              <h3 class="project-title">Phishing Site Detector</h3>
+              <span class="badge sec">Malicious Classifier</span>
+            </div>
+            <div class="project-stack mono">Python · Flask · Scikit-learn · HTML · CSS</div>
+            <ul class="project-desc">
+              <li>Phishing URL classifier utilizing 30+ handcrafted structural, domain, and metadata features.</li>
+              <li>Predicts classification probabilities for input links (Safe / Unsafe).</li>
+              <li>Served through a responsive Flask UI backend with real-time scoring.</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/Mayankchauhan008/PHISHING-WEB-SITES-DETECTION" target="_blank" rel="noopener"
+                class="project-link">Repository &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Cybersecurity & ML: FUTURE_ML_03 -->
+          <article class="project-card glow-card bracket-frame reveal cat-cyber">
+            <div class="project-top">
+              <h3 class="project-title">NLP Support Chatbot</h3>
+              <span class="badge ml">Chatbot / NLP</span>
+            </div>
+            <div class="project-stack mono">Python · NLTK · TensorFlow · Flask · JSON</div>
+            <ul class="project-desc">
+              <li>Customer service chatbot recognizing customer intents, trained on support logs and FAQs.</li>
+              <li>Tokenizes and lemmatizes messages with NLTK; classifies intents with a neural network.</li>
+              <li>Includes a Flask frontend and an analytics endpoint to map intent distributions.</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/Mayankchauhan008/FUTURE_ML_03" target="_blank" rel="noopener"
+                class="project-link">Repository &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Cybersecurity & ML: CodeAlpha_heart_disease -->
+          <article class="project-card glow-card bracket-frame reveal cat-cyber">
+            <div class="project-top">
+              <h3 class="project-title">Heart Disease Predictor</h3>
+              <span class="badge ml">Healthcare AI</span>
+            </div>
+            <div class="project-stack mono">Python · Jupyter · Scikit-learn · Pandas</div>
+            <ul class="project-desc">
+              <li>Predictive model analyzing patient metrics (cholesterol, heart rate) to evaluate cardiac risks.</li>
+              <li>Implements data engineering, feature scaling, and ensemble modeling.</li>
+              <li>Optimizes hyperparameter configurations to maximize classification scores.</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/Mayankchauhan008/CodeAlpha_heart_disease" target="_blank" rel="noopener"
+                class="project-link">Repository &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Cybersecurity & ML: CodeAlpha_Credit_Scoring -->
+          <article class="project-card glow-card bracket-frame reveal cat-cyber">
+            <div class="project-top">
+              <h3 class="project-title">Credit Scoring Model</h3>
+              <span class="badge ml">Finance ML</span>
+            </div>
+            <div class="project-stack mono">Python · Jupyter · Random Forest · Logistic Regression</div>
+            <ul class="project-desc">
+              <li>Fintech model determining borrower default probabilities based on historical profiles.</li>
+              <li>Handles extreme class imbalances and formats feature inputs.</li>
+              <li>Evaluates creditworthiness using metrics (AUC-ROC score, confusion matrix).</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/Mayankchauhan008/CodeAlpha_Credit_Scoring" target="_blank" rel="noopener"
+                class="project-link">Repository &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Data & Analytics: IPL-Data-Analysis -->
+          <article class="project-card glow-card bracket-frame reveal cat-data">
+            <div class="project-top">
+              <h3 class="project-title">IPL Cricket Analysis</h3>
+              <span class="badge ml">Data Analytics</span>
+            </div>
+            <div class="project-stack mono">Python · Pandas · Power BI · Data Cleaning</div>
+            <ul class="project-desc">
+              <li>Exploratory data analysis (EDA) pipeline tracking T20 match details and batting/bowling statistics.
+              </li>
+              <li>Performs data preprocessing, formatting, and aggregations using Python.</li>
+              <li>Wired into an interactive Power BI dashboard highlighting player and team outcomes.</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/Mayankchauhan008/IPL-Data-Analysis" target="_blank" rel="noopener"
+                class="project-link">Repository &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Data & Analytics: Airline-Flight -->
+          <article class="project-card glow-card bracket-frame reveal cat-data">
+            <div class="project-top">
+              <h3 class="project-title">Airline Delay Predictor</h3>
+              <span class="badge ml">Regression Studies</span>
+            </div>
+            <div class="project-stack mono">Python · Jupyter · Regression · Matplotlib · Seaborn</div>
+            <ul class="project-desc">
+              <li>Regression pipeline predicting airline departure/arrival delays from transactional histories.</li>
+              <li>Performs outlier treatment, categorical mapping, and data visualizations.</li>
+              <li>Trains and compares five regression algorithms (Linear Regression, Random Forest, etc.).</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/Mayankchauhan008/Airline-Flight" target="_blank" rel="noopener"
+                class="project-link">Repository &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Data & Analytics: FUTURE_ML_02 -->
+          <article class="project-card glow-card bracket-frame reveal cat-data">
+            <div class="project-top">
+              <h3 class="project-title">Stock Price Predictor</h3>
+              <span class="badge ml">Forecasting</span>
+            </div>
+            <div class="project-stack mono">Python · XGBoost · Random Forest · EDA · Yahoo API</div>
+            <ul class="project-desc">
+              <li>Pipeline forecasting stock trends using historical quotes (Yahoo Finance/CSV).</li>
+              <li>Engineers lagged pricing, technical indicators, and rolling moving averages.</li>
+              <li>Evaluates output accuracy metrics (MSE, RMSE, MAE) and plots trends.</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/Mayankchauhan008/FUTURE_ML_02" target="_blank" rel="noopener"
+                class="project-link">Repository &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Data & Analytics: Car-Price-Prediction-System -->
+          <article class="project-card glow-card bracket-frame reveal cat-data">
+            <div class="project-top">
+              <h3 class="project-title">Car Resale Predictor</h3>
+            </div>
+            <div class="project-stack mono">Python · Linear Regression · Flask · HTML · CSS</div>
+            <ul class="project-desc">
+              <li>Resale price estimator modeling used car valuations from Quikr listings.</li>
+              <li>Features data cleaning, mapping, and a Linear Regression fit.</li>
+              <li>Served via a web UI receiving company, model, fuel type, and mileage features.</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/Mayankchauhan008/Car-Price-Prediction-System" target="_blank" rel="noopener"
+                class="project-link">Repository &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Data & Analytics: FUTURE_ML_01 -->
+          <article class="project-card glow-card bracket-frame reveal cat-data">
+            <div class="project-top">
+              <h3 class="project-title">Sales Forecast System</h3>
+              <span class="badge ml">Time Series</span>
+            </div>
+            <div class="project-stack mono">Prophet · Altair · Python · Time-Series</div>
+            <ul class="project-desc">
+              <li>Time-series forecasting model loading transactions with ISO-8859-1 encodings.</li>
+              <li>Aggregates sales sums by datetime intervals for time series formatting.</li>
+              <li>Trains Meta's Prophet model to evaluate and plot future revenue curves.</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/Mayankchauhan008/FUTURE_ML_01" target="_blank" rel="noopener"
+                class="project-link">Repository &rarr;</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PATENT SECTION -->
+    <section id="patent">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="section-num">05</span>
+          <h2>Patent</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="patent-card glow-card reveal">
+          <!-- Top bar -->
+          <div class="patent-topbar">
+            <div class="patent-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+              </svg>
+            </div>
+            <div class="patent-status-row">
+              <span class="patent-status-pill">✦ Published</span>
+              <span class="patent-office mono">Indian Patent Office</span>
+            </div>
+          </div>
+
+          <div class="patent-divider"></div>
+
+          <!-- Main content -->
+          <div class="patent-body">
+            <div class="patent-meta-col">
+              <div class="patent-label mono">Patent Title</div>
+              <h3 class="patent-title">Modular Recognition Unit</h3>
+              <div class="patent-label mono" style="margin-top:20px;">Filed &amp; Status</div>
+              <div class="patent-filed mono">IPO · Published</div>
+              <div class="patent-tags">
+                <span class="patent-tag">CNN</span>
+                <span class="patent-tag">OCR</span>
+                <span class="patent-tag">IoT</span>
+                <span class="patent-tag">Computer Vision</span>
+              </div>
+            </div>
+            <div class="patent-desc-col">
+              <div class="patent-label mono">Abstract</div>
+              <p class="patent-desc">An AI- and IoT-based smart retail system using computer vision (CNN + OCR) to
+                enable queue-free, cashier-less shopping — without tagging a single product. Products are identified
+                in real time through a camera feed; a virtual cart is updated live and billing is processed
+                automatically. Filed and published through the Indian Patent Office.</p>
+              <div class="patent-highlight">
+                <div class="patent-stat">
+                  <span class="patent-highlight-num">92%</span>
+                  <span class="patent-highlight-label">Detection Accuracy</span>
+                </div>
+                <div class="patent-stat-divider"></div>
+                <div class="patent-stat">
+                  <span class="patent-highlight-num">0</span>
+                  <span class="patent-highlight-label">Manual Tags Required</span>
+                </div>
+                <div class="patent-stat-divider"></div>
+                <div class="patent-stat">
+                  <span class="patent-highlight-num">Real-time</span>
+                  <span class="patent-highlight-label">Billing Pipeline</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS & PROFILES SECTION -->
+    <section id="certifications">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="section-num">06</span>
+          <h2>Certifications</h2>
+          <div class="section-line"></div>
+        </div>
+        <div class="cert-grid">
+          <div class="cert-card glow-card reveal">
+            <h3>Foundation to Data Analytics AI</h3>
+            <div class="issuer">Samatrix</div>
+            <div class="status">Completed</div>
+          </div>
+          <div class="cert-card glow-card reveal">
+            <h3>Data Analysis using Python</h3>
+            <div class="issuer">Samatrix</div>
+            <div class="status">Completed</div>
+          </div>
+          <div class="cert-card glow-card reveal">
+            <h3>Machine Learning with Python</h3>
+            <div class="issuer">Coursera</div>
+            <div class="status">Completed</div>
+          </div>
+          <div class="cert-card glow-card reveal">
+            <h3>DBMS</h3>
+            <div class="issuer">NPTEL</div>
+            <div class="status">Completed</div>
+          </div>
+          <div class="cert-card glow-card reveal">
+            <h3>DSA using Java</h3>
+            <div class="issuer">NPTEL</div>
+            <div class="status">Completed</div>
+          </div>
+        </div>
+
+        <div class="section-head reveal" style="margin-top: 64px;">
+          <span class="section-num">07</span>
+          <h2>Coding Profiles</h2>
+          <div class="section-line"></div>
+        </div>
+        <div class="profiles-row reveal">
+          <a href="https://leetcode.com/u/Mayank_Chauhan_008/" target="_blank" rel="noopener"
+            class="profile-pill glow-card">LeetCode &rarr;</a>
+          <a href="https://codolio.com/profile/MayankChauhan" target="_blank" rel="noopener"
+            class="profile-pill glow-card">Codolio &rarr;</a>
+          <a href="https://github.com/Mayankchauhan008" target="_blank" rel="noopener"
+            class="profile-pill glow-card">GitHub &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="contact-section">
+
+      <div class="container">
+
+        <!-- Left Side -->
+        <div class="contact-left">
+
+          <span class="section-number">08 — CONTACT</span>
+
+          <h2>Let's build <br>something</h2>
+
+          <p class="contact-description">
+            Open to full-time <strong>AI/ML Engineer</strong>,
+            <strong>Machine Learning Engineer</strong>, and
+            <strong>Data Scientist</strong> roles.
+            Whether you have a project, internship, or job
+            opportunity, I'd love to hear from you.
+          </p>
+
+          <div class="contact-details">
+
+            <div class="contact-item">
+              <span>📧</span>
+              <a href="mailto:mayankchauhan966@gmail.com">
+                mayankchauhan966@gmail.com
+              </a>
+            </div>
+
+            <div class="contact-item">
+              <span>📱</span>
+              <a href="tel:+919664734452">
+                +91 96647 34452
+              </a>
+            </div>
+
+            <div class="contact-item">
+              <span>📍</span>
+              <span>Bhanvad, Dwarka, Gujarat, India</span>
+            </div>
+
+            <div class="contact-item available">
+              <span>🟢</span>
+              <span>Available for Full-Time Opportunities</span>
+            </div>
+
+          </div>
+
+          <div class="contact-buttons">
+
+            <a href="Mayank_Chauhan_Resume.pdf" download class="btn primary-btn">
+              Resume
+            </a>
+
+            <a href="https://github.com/Mayankchauhan008" target="_blank" class="btn secondary-btn">
+              GitHub
+            </a>
+
+            <a href="https://www.linkedin.com/in/mayank-chauhan2005/" target="_blank" class="btn secondary-btn">
+              LinkedIn
+            </a>
+
+          </div>
+
+        </div>
+
+        <!-- Right Side -->
+
+        <div class="contact-right">
+
+          <form id="contactForm">
+
+            <div class="input-group">
+              <input type="text" required>
+              <label>Name</label>
+            </div>
+
+            <div class="input-group">
+              <input type="email" required>
+              <label>Email</label>
+            </div>
+
+            <div class="input-group">
+              <input type="text" required>
+              <label>Subject</label>
+            </div>
+
+            <div class="input-group">
+              <textarea rows="6" required></textarea>
+              <label>Message</label>
+            </div>
+
+            <button type="submit" class="send-btn">
+              SEND MESSAGE →
+            </button>
+
+          </form>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="wrap footer-row">
+      <span>&copy; 2026 Mayank Chauhan.</span>
+      <span>Bhanvad, Dwarka, Gujarat, India</span>
+    </div>
+  </footer>
+
+</body>
+
+</html>
