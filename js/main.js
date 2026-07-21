@@ -29,13 +29,12 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   };
   window.addEventListener('scroll', handleScroll);
-  handleScroll(); // Run once in case page starts scrolled
+  handleScroll();
 
   // --- Global Background Mouse Spotlight ---
   document.body.addEventListener('mousemove', (e) => {
-    // Standardize to client coordinates for background fixed positioning
-    document.body.style.setProperty('--mouse-x', `${e.clientX}px`);
-    document.body.style.setProperty('--mouse-y', `${e.clientY}px`);
+    document.body.style.setProperty('--mouse-x', e.clientX + 'px');
+    document.body.style.setProperty('--mouse-y', e.clientY + 'px');
   });
 
   // --- Card Mouse Glow Effect ---
@@ -45,8 +44,8 @@ document.addEventListener('DOMContentLoaded', () => {
       const rect = card.getBoundingClientRect();
       const x = e.clientX - rect.left;
       const y = e.clientY - rect.top;
-      card.style.setProperty('--card-x', `${x}px`);
-      card.style.setProperty('--card-y', `${y}px`);
+      card.style.setProperty('--card-x', x + 'px');
+      card.style.setProperty('--card-y', y + 'px');
     });
   });
 
@@ -59,7 +58,7 @@ document.addEventListener('DOMContentLoaded', () => {
         revealObserver.unobserve(entry.target);
       }
     });
-  }, { 
+  }, {
     threshold: 0.1,
     rootMargin: '0px 0px -50px 0px'
   });
@@ -74,12 +73,11 @@ document.addEventListener('DOMContentLoaded', () => {
         setTimeout(() => {
           entry.target.classList.remove('active');
         }, 1200);
-        // We only trigger it once on scroll reveal, but hover styles also exist in CSS
         frameObserver.unobserve(entry.target);
       }
     });
-  }, { 
-    threshold: 0.3 
+  }, {
+    threshold: 0.3
   });
   frames.forEach(frame => frameObserver.observe(frame));
 
@@ -93,7 +91,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const id = entry.target.getAttribute('id');
         navLinks.forEach(link => {
           const href = link.getAttribute('href');
-          if (href === `#${id}`) {
+          if (href === '#' + id) {
             link.classList.add('active');
           } else {
             link.classList.remove('active');
@@ -103,7 +101,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }, {
     threshold: 0.3,
-    rootMargin: '-20% 0px -60% 0px' // Focus observer center-ish viewport
+    rootMargin: '-20% 0px -60% 0px'
   });
 
   sections.forEach(section => navObserver.observe(section));
@@ -115,21 +113,17 @@ document.addEventListener('DOMContentLoaded', () => {
   if (filterButtons.length > 0 && projectCards.length > 0) {
     filterButtons.forEach(btn => {
       btn.addEventListener('click', () => {
-        // Toggle active state on buttons
         filterButtons.forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
 
         const filterValue = btn.getAttribute('data-filter');
 
         projectCards.forEach(card => {
-          // Clear animation and hidden states
           card.classList.remove('fade-in');
           card.classList.remove('hide');
 
           if (filterValue === 'all' || card.classList.contains(filterValue)) {
-            // Add reveal transition class to force reveal state
             card.classList.add('in');
-            // Force redraw/reflow to reset animation
             void card.offsetWidth;
             card.classList.add('fade-in');
           } else {
@@ -139,53 +133,50 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     });
   }
-  // --- Email Copy & Launch Handler ---
+
+  // --- Email Copy Handler (About section email box) ---
   const emailLinks = document.querySelectorAll('a[href^="mailto:"]');
   emailLinks.forEach(link => {
     link.addEventListener('click', (e) => {
       e.preventDefault();
       const mailAddress = link.getAttribute('href').replace('mailto:', '');
-      
-      // Copy to clipboard
+
       navigator.clipboard.writeText(mailAddress).then(() => {
-        let toastAlert = document.getElementById('email-toast');
-        if (!toastAlert) {
-          toastAlert = document.createElement('div');
-          toastAlert.id = 'email-toast';
-          toastAlert.style.cssText = `
-            position: fixed;
-            bottom: 24px;
-            right: 24px;
-            background: #161B22;
-            color: #00E5FF;
-            border: 1px solid rgba(0, 229, 255, 0.3);
-            padding: 12px 24px;
-            border-radius: 4px;
-            font-family: 'IBM Plex Mono', monospace;
-            font-size: 13px;
-            z-index: 1000;
-            box-shadow: 0 4px 15px rgba(0, 229, 255, 0.2);
-            transition: opacity 0.3s, transform 0.3s;
-            transform: translateY(20px);
-            opacity: 0;
-            pointer-events: none;
-          `;
-          document.body.appendChild(toastAlert);
-        }
-        toastAlert.textContent = `Email copied: ${mailAddress}`;
-        toastAlert.style.opacity = '1';
-        toastAlert.style.transform = 'translateY(0)';
-        
-        setTimeout(() => {
-          toastAlert.style.opacity = '0';
-          toastAlert.style.transform = 'translateY(20px)';
-        }, 3000);
+        showToast('Email copied: ' + mailAddress);
       });
 
-      // Fallback try to launch mail client
       setTimeout(() => {
-        window.location.href = `mailto:${mailAddress}`;
+        window.location.href = 'mailto:' + mailAddress;
       }, 150);
     });
   });
+
+  // --- Email Copy Handler (Contact section - click on email text copies) ---
+  const emailCopyBtn = document.getElementById('emailCopyBtn');
+  if (emailCopyBtn) {
+    emailCopyBtn.addEventListener('click', function () {
+      const email = this.textContent.trim();
+      navigator.clipboard.writeText(email).then(function () {
+        showToast('Email copied: ' + email);
+      });
+    });
+  }
+
+  // --- Toast helper ---
+  function showToast(text) {
+    var toast = document.getElementById('email-toast');
+    if (!toast) {
+      toast = document.createElement('div');
+      toast.id = 'email-toast';
+      toast.style.cssText = 'position:fixed;bottom:24px;right:24px;background:#161B22;color:#00E5FF;border:1px solid rgba(0,229,255,0.3);padding:12px 24px;border-radius:4px;font-family:IBM Plex Mono,monospace;font-size:13px;z-index:1000;box-shadow:0 4px 15px rgba(0,229,255,0.2);transition:opacity 0.3s,transform 0.3s;transform:translateY(20px);opacity:0;pointer-events:none;';
+      document.body.appendChild(toast);
+    }
+    toast.textContent = text;
+    toast.style.opacity = '1';
+    toast.style.transform = 'translateY(0)';
+    setTimeout(function () {
+      toast.style.opacity = '0';
+      toast.style.transform = 'translateY(20px)';
+    }, 3000);
+  }
 });
